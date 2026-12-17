@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Gym Tracker</string>
+    <string name="gym_widget_description">Marca los días que vas al gimnasio</string>
+</resources>
