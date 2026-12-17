@@ -5,4 +5,4 @@
     android:initialLayout="@layout/gym_widget"
     android:resizeMode="horizontal|vertical"
     android:widgetCategory="home_screen"
-    android:description="Marca los días que vas al gimnasio" />
+    android:description="@string/gym_widget_description" />
